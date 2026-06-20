@@ -70,14 +70,6 @@ Typical settings: f = 10 Hz, A = 1 V, N = 100, Fs = 100 Hz; noise mean 0, σ ∈
 
 ---
 
-### Notes on the source documents (not in the originals)
-
-- **Auto-correlation equation:** Both PDFs print Eq. (2) as `Σ x(n)x(n)`, omitting the lag term. The correct definition `Σ x(n)x(n−ℓ)` is used above.
-- **Swapped definitions:** Both PDFs' prose label cross- vs. auto-correlation inconsistently (the line describing "a signal with itself" is attached to *cross*-correlation). The standard convention is used above.
-- **Damping terminology conflict:** The reports variously call the sine auto-/cross-correlation result "overdamp" and "underdamp." A decaying *oscillation* is properly **underdamped** (oscillatory with a decaying envelope); "overdamped" implies no oscillation. This needs verification against the intended meaning. [Medium confidence — based on standard control/signal terminology.]
-
----
-
 ## Author
 
 **Windy Deftia M**  
